@@ -12,6 +12,12 @@
 
 **Размещение:** полная реализация — `xn0n/lct-research-platform` (private); эта витрина — `xn0n/lct-research-platform-showcase` (public). Имя и история приватной реализации сохраняются.
 
+## Engineering snapshot
+
+Research backend prototype for connecting open sources, claims and evidence. FastAPI and background jobs support research history and source collection. The documented analysis stage uses a deterministic stub.
+
+[Applied AI engineering portfolio](https://github.com/xn0n/python-toolbox/blob/main/PORTFOLIO.md)
+
 ## Что реализовано в backend
 
 | Область | Возможности |
